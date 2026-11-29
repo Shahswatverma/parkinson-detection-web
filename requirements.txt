@@ -1,3 +1,4 @@
+
 streamlit
 Pillow
 numpy
@@ -7,3 +8,4 @@ seaborn
 scikit-learn
 tensorflow==2.16.1
 ultralytics
+huggingface_hub
